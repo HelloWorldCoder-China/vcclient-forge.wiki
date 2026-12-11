@@ -1,7 +1,6 @@
 You can use **General RVC Model Library Index** to create a index that allows users to quickly download models from directed places with everything ready to use!
 
-Explenation:
-`
+Explenation:  
     Definitions of special terms used below:
 
       Mirror-adaptive link format: a dictionary whose entries take the form
@@ -49,4 +48,27 @@ Explenation:
         // ...
       ]
     }
-`
+
+Example File:  
+    {
+      "DBName": "",
+      "IndexVersion": 1,
+      "BaseURI": {},
+      "DBIcon": "",
+      "DBDescription": "",
+      "DBAuthor": "",
+      "DBSite": "",
+      "Models": [
+        {
+          "Name": "",
+          "Icon": {},
+          "Model": {},
+          "Index": {},
+          "Pitch": 0,
+          "IndexRate": 0
+        }
+      ],
+      "Childs": [
+        ""
+      ]
+    }

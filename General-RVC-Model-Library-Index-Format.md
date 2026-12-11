@@ -1,7 +1,8 @@
 You can use **General RVC Model Library Index** to create a index that allows users to quickly download models from directed places with everything ready to use!
 
 Explenation:
-`    Definitions of special terms used below:
+`
+    Definitions of special terms used below:
 
       Mirror-adaptive link format: a dictionary whose entries take the form
       {"Default": "default link", "country code": "mirror link", ...}. A link may
